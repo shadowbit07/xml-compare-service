@@ -1,0 +1,29 @@
+comparison:
+  api1:
+    url: "http://localhost:8081/api/v1/documents"
+    username: "user1"
+    password: "password1"
+    headers:
+      X-Source-System: "Legacy"
+    request-body-file: "classpath:request1.xml"
+    id-path: "id"
+  api2:
+    url: "http://localhost:8082/api/v1/documents"
+    username: "user2"
+    password: "password2"
+    ignore-element-prefix: true
+    headers:
+      X-Source-System: "Modern"
+    request-body-file: "classpath:request2.xml"
+    id-path: "id"
+  document:
+    root-path: "/root/items/item"
+
+logging:
+  level:
+    com.utility.xmlcompare: DEBUG
+    org.springframework.web: DEBUG
+
+server:
+  error:
+    include-stacktrace: always

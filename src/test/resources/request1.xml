@@ -1,0 +1,4 @@
+<request>
+    <type>GetDocuments</type>
+    <filter>ALL</filter>
+</request>

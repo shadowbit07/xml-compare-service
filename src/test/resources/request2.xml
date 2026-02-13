@@ -1,0 +1,4 @@
+<ns:request>
+    <ns:type>GetDocuments</ns:type>
+    <ns:filter>ALL</ns:filter>
+</ns:request>
